@@ -1,0 +1,15 @@
+{
+  "projectId": "SIM-PROJECT-001",
+  "projectName": "Solar Energy Project",
+  "projectType": "Renewable Energy",
+  "country": "India",
+  "location": "Kerala",
+  "vintageYear": 2026,
+  "co2eQuantityTonnes": 10,
+  "methodology": "Simulated Renewable Energy Methodology",
+  "verificationStatus": "SIMULATED",
+  "issuerType": "Student Test Issuer",
+  "documentHash": "SIMULATED-DOCUMENT-HASH-001",
+  "description": "Educational blockchain simulation of a carbon credit project.",
+  "disclaimer": "This is simulated data for an educational blockchain project and does not represent an officially verified or legally recognized carbon credit."
+}
